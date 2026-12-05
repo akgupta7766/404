@@ -1,0 +1,6 @@
+{
+  "name": "404 — The Lost Dimension",
+  "description": "An interactive 3D cosmic 404 experience featuring a swirling Milky Way galaxy, spacecraft-to-monolith choreography, spatial audio synthesis, and light/dark themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
